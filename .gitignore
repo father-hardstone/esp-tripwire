@@ -1,0 +1,12 @@
+# Build output and Python environment
+.pio/
+.venv/
+__pycache__/
+
+# This PC only
+platformio.local.ini
+.vscode/*
+!.vscode/extensions.json
+
+# Live view sessions
+recordings/
