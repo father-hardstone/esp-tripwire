@@ -12,7 +12,8 @@ The **sender** only needs USB power. The **alarm** board gets a small speaker:
 ![Alarm board wiring](docs/wiring.svg)
 
 Don't skip the resistor, it protects the pins. Seven 1k resistors side by side
-work well (143 Ω). The speaker does not connect to GND.
+work well (143 Ω). The speaker does not connect to GND. Pin positions differ
+between boards, so go by the printed labels.
 
 ## Setup
 
