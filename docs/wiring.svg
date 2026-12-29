@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Alarm board wiring: GPIO 25 through a resistor to speaker plus, speaker minus to GPIO 26</title>
+  <rect width="640" height="260" rx="8" fill="#ffffff"/>
+  <g fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="40" y="40" width="160" height="180" rx="6"/>
+    <path d="M200 80H275L281 68L293 92L305 68L317 92L329 68L341 92L347 80H500V108"/>
+    <path d="M200 180H500V152"/>
+    <path d="M488 108H512V152H488ZM512 108L540 86V174L512 152"/>
+  </g>
+  <g fill="#222222">
+    <circle cx="200" cy="80" r="5"/>
+    <circle cx="200" cy="180" r="5"/>
+    <g font-size="16">
+      <text x="186" y="86" text-anchor="end">GPIO 25</text>
+      <text x="186" y="186" text-anchor="end">GPIO 26</text>
+      <text x="311" y="122" text-anchor="middle">100-250 Ω</text>
+      <text x="556" y="136">Speaker</text>
+      <text x="478" y="112" text-anchor="end">+</text>
+      <text x="478" y="160" text-anchor="end">-</text>
+    </g>
+    <text x="56" y="138" font-size="18" font-weight="600">ESP32 (alarm)</text>
+  </g>
+</svg>
